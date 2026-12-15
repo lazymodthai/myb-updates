@@ -1,42 +1,42 @@
 {
   "schema": 1,
   "latest": {
-    "versionCode": 13,
-    "versionName": "0.3.8",
-    "notes": "- เร็วขึ้นและใช้แรมน้อยลง: แท็บที่ไม่ได้ดูเกิน 30 นาทีจะพักหน้าไว้ และโหลดกลับพร้อมประวัติย้อนกลับเมื่อแตะ (เมื่อแรมใกล้เต็ม แอปจะพักแท็บพื้นหลังเร็วขึ้น)\n- ไฟล์ติดตั้งเล็กลงราว 20 MB: บีบโค้ดของแอป และตัดรายการกรองของ AdGuard ที่ไม่ได้ใช้ออก (เปิดใช้ภายหลังได้ แอปจะดาวน์โหลดให้)",
+    "versionCode": 14,
+    "versionName": "0.3.9",
+    "notes": "- บุ๊กมาร์กเว็บเดียวกันรวมเป็นโฟลเดอร์ให้อัตโนมัติตอนเพิ่ม (เช่น บุ๊กมาร์ก YouTube อันที่สองจะรวมกับอันแรกในโฟลเดอร์ youtube.com) แตะโฟลเดอร์เพื่อเปิด/ปิด กดค้างที่บุ๊กมาร์กเพื่อย้ายออกจากโฟลเดอร์ หรือกดค้างที่โฟลเดอร์เพื่อยกเลิกโฟลเดอร์",
     "apk": {
-      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.8/myB-0.3.8.apk",
-      "size": 114153494,
-      "sha256": "b9495525a50fa8f49c36901c4067c3b240dad447b82ddd5b6c78920557a2e969"
+      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.9/myB-0.3.9.apk",
+      "size": 114159826,
+      "sha256": "fb2cc9048dcbbc2a0299dcf0c3d1f017647e95343a9e5773262309bb74e5f0d2"
     }
   },
   "patches": [
     {
+      "fromVersionCode": 13,
+      "fromSha256": "b9495525a50fa8f49c36901c4067c3b240dad447b82ddd5b6c78920557a2e969",
+      "toVersionCode": 14,
+      "windowLog": 27,
+      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.9/myB-13-to-14.patch.zst",
+      "size": 3405289,
+      "sha256": "06addea1d80255cef6ba4aa975baeeb7f14b5cf37bd99b791802f3557b52b69a"
+    },
+    {
       "fromVersionCode": 12,
       "fromSha256": "dae26f1759beb7e3883fb55265bd7d1dc11cdaa483cd5538b21c60415602bd5f",
-      "toVersionCode": 13,
+      "toVersionCode": 14,
       "windowLog": 28,
-      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.8/myB-12-to-13.patch.zst",
-      "size": 3705782,
-      "sha256": "8cf2f405c8e6ad920fb3d7c0ed5e4506d3b2d6bd165f730a033ab0fae11089d7"
+      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.9/myB-12-to-14.patch.zst",
+      "size": 3712752,
+      "sha256": "a7fea132af784d58042f7cbc89d58d070c04cb1bef5c0510e9278267173ec145"
     },
     {
       "fromVersionCode": 11,
       "fromSha256": "5b83765fa553bc774823dafda818bb91505be85a00a6392f6193eb8d0651e902",
-      "toVersionCode": 13,
+      "toVersionCode": 14,
       "windowLog": 28,
-      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.8/myB-11-to-13.patch.zst",
-      "size": 3785895,
-      "sha256": "c3aeb2f926070d3e9ef91f2465d9d2ff265ebcc16bf13cea07dcd3ab34129c12"
-    },
-    {
-      "fromVersionCode": 10,
-      "fromSha256": "453538d4e467355fc1ecd26481801bed1f9cd6321e44f2307413a0c410890845",
-      "toVersionCode": 13,
-      "windowLog": 28,
-      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.8/myB-10-to-13.patch.zst",
-      "size": 3795984,
-      "sha256": "0e94ab347bbd3b541db0b40d284023ec664a7f7e6a5fb35c558a2c76991e2857"
+      "url": "https://github.com/lazymodthai/myb-updates/releases/download/v0.3.9/myB-11-to-14.patch.zst",
+      "size": 3792926,
+      "sha256": "02fc3739127032e404689337ab41573d82cd53ecad7b6e17574e5fe79ddc88ff"
     }
   ],
   "filters": {
