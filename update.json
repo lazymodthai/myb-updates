@@ -46,13 +46,13 @@
     "sha256": "5d0766ca082df28c294f0533ca84a7de7e5bab6504a902420336706f4c5f2b21"
   },
   "macos": {
-    "version": "0.4.4",
-    "notes": "แก้ลงชื่อเข้าใช้ Google (และเว็บอื่น) ค้างที่ \"ลงชื่อเข้าใช้ให้เสร็จด้วยพาสคีย์\" บน Mac: ตอนนี้เว็บจะเสนอวิธีอื่น (รหัสผ่าน, ยืนยันทางโทรศัพท์) ให้ทันที เพราะ myB บน Mac ยังใช้พาสคีย์ไม่ได้",
+    "version": "0.4.5",
+    "notes": "บุ๊กมาร์กเว็บเดียวกันบนแถบบุ๊กมาร์กรวมเป็นโฟลเดอร์ให้อัตโนมัติตอนเพิ่ม (เช่น YouTube อันที่สองรวมกับอันแรกในโฟลเดอร์ youtube.com) ย้ายออกได้จากเมนูของโฟลเดอร์ → ย้ายออกจากโฟลเดอร์ · ชื่อบุ๊กมาร์กเว้นว่างได้: แถบบุ๊กมาร์กจะแสดงแค่ไอคอน ประหยัดที่ · หน้าต่างแก้ไขบุ๊กมาร์ก (และหน้าต่างถามอื่นๆ) ขยายพอดีเนื้อหา ปุ่มบันทึกไม่ถูกตัดและไม่ต้องเลื่อน · ให้ Claude Code / AI คุม myB ได้เต็มที่: เปิด/ปิดจากเมนู ⋮ (หรือเมนู myB) → ให้ AI คุม myB แล้วกดเปิด myB ใหม่ คำสั่งสำหรับเพิ่มใน Claude Code อยู่ที่ ตั้งค่า → ให้ AI คุม myB (chrome-devtools-mcp ที่ 127.0.0.1:9333) — เปิดแท็บใหม่ สลับแท็บ ปิดแท็บ คลิก กรอก จับภาพ และตอบ alert/confirm/prompt ได้ ส่วนแถบเครื่องมือของ myB ถูกซ่อนไม่ให้ AI แตะ · ระหว่างเปิดไว้ วิดีโอที่มี DRM จะเล่นไม่ได้",
     "arm64": {
-      "url": "https://github.com/lazymodthai/myb-updates/releases/download/mac-v0.4.4/myB-0.4.4-arm64-mac.zip",
-      "size": 126540196,
-      "sha256": "abd6e92f2c873457d4122c839fce45858c667323ecb8145093b32aca99ca503e",
-      "signature": "9AwO7za1hGF/zSFV7eNGK/xzLJFHa+tVcso6G737DuH6wJH9VnAV1dliUswIRskZ2S8Ox35+14k3n0afexxMDA=="
+      "url": "https://github.com/lazymodthai/myb-updates/releases/download/mac-v0.4.5/myB-0.4.5-arm64-mac.zip",
+      "size": 128609064,
+      "sha256": "73b5e1d224d91bdb8b4c7add13ae51cd60366bc16ee60fa935b99de0dfe8daba",
+      "signature": "7QfCLGbjCPgoOvEwKRPlnfrDK0HNbC9mR5/houAxKPXSuc578Feonwqtv8UWNmvtBUPFwqO5dJpyYvxhnNnmBg=="
     }
   },
   "windows": {
